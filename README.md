@@ -1,16 +1,37 @@
-# Hiiiiiii!
-
-
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=jmvidal26&color=0077B5&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
 
-### 🎓 Computer Engineering Student | Software & AI Systems Developer
-<div align="center">
-  
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/jesús-vidal-5063023b5)
-[<img src="https://img.shields.io/badge/Microsoft_Learn-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />](https://learn.microsoft.com/training/?wt.mc_id=studentamb_639067)
-[<img src="https://img.shields.io/badge/Credly-ff8000?style=for-the-badge&logo=credly&logoColor=white" />](https://www.credly.com/users/jesus-vidal.abe33684)
+<!-- Banner Header (PKM: Naranja / Azul / Blanco) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:0077B5,80:1D4ED8,100:FF7A00&height=175&section=header&text=Hiiiiiii!&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=jesvid%20%E2%9C%A6%20jmvidal26&descAlignY=60&descSize=16&animation=fadeIn" alt="Hiiiiiii!" />
+
+<br/>
+
+<!-- Animación ASCII: 'jesvid' -> se encoge/multiplica -> cambia letra y color -> tu cara -->
+<img width="100%" max-width="800" src="./assets/jesvid-ascii.svg" alt="jesvid ASCII portrait animation" />
+
+<br/><br/>
+
+<!-- Separador PKM Naranja - Blanco - Azul -->
+<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF7A00,50:FFFFFF,100:0077B5&height=4" alt="divider" />
+
+<br/>
+
+<!-- Contador original de visitas con la nueva paleta -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jmvidal26&color=FF7A00&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0B1220" alt="Profile Views" />
+</p>
+
+<!-- Rol exacto de tu README original -->
+<h3>🎓 Computer Engineering Student | Software & AI Systems Developer</h3>
+
+<!-- Badges originales con paleta azul / naranja / blanco -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/jesús-vidal-5063023b5" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+  <a href="https://learn.microsoft.com/training/?wt.mc_id=studentamb_639067" target="_blank">
+    <img src="https://img.shields.io/badge/Microsoft_Learn-FF7A00?style=for-the-badge&logo=microsoft&logoColor=FFFFFF" alt="Microsoft Learn" />
+  </a>
+</p>
 
 ## 🚀 About Me
 
@@ -126,4 +147,13 @@ const jesus = {
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/jmvidal26/jmvidal26/output/snake.svg" alt="Snake animation" />
+</div>
+<br/>
+
+<!-- Separador PKM Naranja - Blanco - Azul -->
+<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0077B5,50:FFFFFF,100:FF7A00&height=4" alt="divider" />
+
+<!-- Footer Wave PKM -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A00,35:0077B5,100:0B1220&height=110&section=footer" alt="Footer" />
+
 </div>
