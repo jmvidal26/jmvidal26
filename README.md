@@ -57,7 +57,8 @@ const jesus = {
     "Linux & Security Tools"
   ],
   currentGoal: "Building high-performance tools and preparing for Google STEP / SWE roles"
-};```
+};
+```
 
 <div align="center">
   
