@@ -27,7 +27,7 @@ jobs:
 
       - name: Generate Argus commits animation
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
         run: python generate_argus_commits.py --user jmvidal26 --theme argus --helmet assets/argus_source.png
 
       - name: Commit and push generated SVG
