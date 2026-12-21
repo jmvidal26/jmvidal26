@@ -5,8 +5,8 @@
 
 <br/>
 
-<!-- Animación ASCII: 'jesvid' -> se encoge/multiplica -> cambia letra y color -> tu cara -->
-<img width="100%" max-width="800" src="./assets/jesvid-ascii.svg" alt="jesvid ASCII portrait animation" />
+<!-- Animación Ultra-HD: Batalla Garchomp (G4 espalda) vs Swampert (G3 frente) -> 'jesvid' -> retrato ASCII -->
+<img width="100%" src="./assets/jesvid-ascii.svg" alt="Garchomp vs Swampert battle and jesvid ultra ASCII portrait animation" />
 
 <br/><br/>
 
@@ -25,7 +25,7 @@
 
 <!-- Badges originales con paleta azul / naranja / blanco -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/jesús-vidal-5063023b5" target="_blank">
+  <a href="https://www.linkedin.com/in/jes%C3%BAs-vidal-5063023b5" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
   </a>
   <a href="https://learn.microsoft.com/training/?wt.mc_id=studentamb_639067" target="_blank">
@@ -35,8 +35,8 @@
 
 ## 🚀 About Me
 
-<div align="left">
-  
+</div>
+
 ```javascript
 const jesus = {
   pronouns: "he/him",
@@ -57,8 +57,7 @@ const jesus = {
     "Linux & Security Tools"
   ],
   currentGoal: "Building high-performance tools and preparing for Google STEP / SWE roles"
-};
-```
+};```
 
 <div align="center">
   
