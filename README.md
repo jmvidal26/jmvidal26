@@ -145,10 +145,9 @@ const jesus = {
 
 ###
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/jmvidal26/jmvidal26/output/snake.svg" alt="Snake animation" />
-</div>
-<br/>
+<p align="center">
+  <img width="100%" src="./assets/argus-commits.svg" alt="Argus visor light commits animation" />
+</p>
 
 <!-- Separador PKM Naranja - Blanco - Azul -->
 <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0077B5,50:FFFFFF,100:FF7A00&height=4" alt="divider" />
